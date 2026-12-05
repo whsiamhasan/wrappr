@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/wrappr-banner.jpg" alt="Wrappr Banner" width="100%" />
+  <img src="wrappr-banner.jpg" alt="Wrappr Banner" width="100%" />
 
   <h1>Wrappr</h1>
   <p><strong>Turn any website into an isolated desktop app. Hub + per-site windows for Windows.</strong></p>
